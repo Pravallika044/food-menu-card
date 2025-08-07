@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Try It - Menu</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        body {
+            background-color:#f8f8f8;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* Menu Card Container */
+        .menu-card {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color:black;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        /* Header Section */
+        .menu-header {
+            background: linear-gradient(135deg,gold 0%, #fad0c4 100%);
+            padding: 30px;
+            text-align: center;
+            color: white;
+        }
+        
+        .menu-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+        
+        .menu-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        
+        .menu-section {
+            padding: 25px 40px;
+            border-bottom: 1px dashed #e0e0e0;
+        }
+        
+        .menu-section:last-child {
+            border-bottom: none;
+        }
+        
+        .section-title {
+            font-size: 1.8rem;
+            color:orange;
+            margin-bottom: 20px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: "";
+            display: block;
+            width: 100px;
+            height: 3px;
+            background: #6bff7f;
+            margin: 10px auto;
+        }
+        
+        /* Menu Items */
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            align-items: center;
+        }
+        
+        .item-info {
+            flex: 1;
+        }
+        
+        .item-name {
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+            color: #333;
+        }
+        
+        .item-Foodname {
+            font-size: 0.9rem;
+            color: whitesmoke;
+            font-style: italic;
+        }
+        
+        .item-img {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: #ff6b6b;
+            margin-left: 20px;
+        }
+        
+        /* Special Items */
+        .special {
+            background-color: #fff9f9;
+            padding: 15px;
+            border-radius: 8px;
+            position: relative;
+        }
+        
+        .special:before {
+            content: "Chef's Special";
+            position: absolute;
+            top: -10px;
+            right: 15px;
+            background: #ff6b6b;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 0.7rem;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        .menu-footer {
+            text-align: center;
+            padding: 20px;
+            background-color: black;
+            font-size: 0.9rem;
+            color: whitesmoke;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .menu-card {
+                margin: 20px;
+            }
+            
+            .menu-header h1 {
+                font-size: 2rem;
+            }
+            
+            .menu-section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-card">
+        <div class="menu-header">
+            <h1>Try it</h1>
+            <p>Savor the flavors of perfection</p>
+        </div>
+        
+        <div class="menu-section">
+            <h2 class="section-title">MAIN COURSE</h2>
+            
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-Foodname"><b>Cheeseburger   -     250/-</b></div>
+                      <div class="item-Foodname"><b>Cheese sandwich -  200/-</b></div>
+                        <div class="item-Foodname"><b>Chicken burger-  350/-</b></div>
+                          <div class="item-Foodname"><b>Spice chikken- 500/-</b></div>
+                            <div class="item-Foodname"><b>Hot dog    -600/-</b></div>
+                </div>
+                <div class="item-img"><img src="img.webp" width="200" height="200"></div>
+            </div>
+        
+        <div class="menu-section">
+            <h2 class="section-title">APPITEZERS</h2>
+            
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-Foodname"><b>Fruit salad-100/-</b></div>
+                       <div class="item-Foodname"><b>Cocktails-99/-</b></div>
+                         <div class="item-Foodname"><b>Nuggets-159/-</b></div>
+                           <div class="item-Foodname"><b>sandwich-150/-</b></div>
+                            <div class="item-Foodname"><b>Frirnch fries-69/-</b></div>
+                </div>
+                <div class="item-img"><img src="fruits.jpg" width="200" height="200"></div>
+                
+            </div>
+        
+        <div class="menu-section">
+            <h2 class="section-title">BEVERAGES</h2>
+            
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-Foodname"><b>Milk shake-99/-</b></div>
+                    <div class="item-Foodname"><b>Iced tea-59/-</b></div>
+                    <div class="item-Foodname"><b>Orange juice-79/-</b></div>
+                    <div class="item-Foodname"><b>Lemon tea-49/-</b></div>
+                    <div class="item-Foodname"><b>Coffee-49/-</b></div>
+                </div>
+                <div class="item-img"><img src="drink.jpg" width="200" height="200"></div>
+            </div>
+            
+            
+        
+        <div class="menu-footer">
+            <p>All dishes prepared fresh daily. Please inform your server of any food allergies.</p>
+            <p>© 2025 Try It Restaurant</p>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
